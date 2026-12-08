@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPORTZONE - Dunia Olahraga</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d18;
+  color: white;
+}
+
+header {
+  background: #101a2c;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #00c8ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #00c8ff;
+}
+
+.hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background:
+  linear-gradient(90deg, #080d18 20%, rgba(8,13,24,.5)),
+  url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1400')
+  center/cover;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #00c8ff;
+}
+
+.hero p {
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #00aeea;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.section-title span {
+  color: #00c8ff;
+}
+
+.about {
+  text-align: center;
+  color: #c5cbd5;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: auto;
+}
+
+.sports {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: #142137;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #00c8ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #c5cbd5;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.contact {
+  text-align: center;
+  background: #101a2c;
+  border-radius: 12px;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+  background: #050912;
+}
+
+@media(max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .sports, .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SPORTZONE.</div>
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#about">Tentang</a>
+    <a href="#sports">Olahraga</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>WELCOME TO <span>SPORTZONE</span></h1>
+    <p>
+      Temukan informasi dunia olahraga, mulai dari
+      sepak bola, badminton, hingga basket.
+      Jadilah generasi yang aktif, sehat, dan berprestasi!
+    </p>
+    <a href="#sports" class="btn">Jelajahi Sekarang</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="section-title">TENTANG <span>KAMI</span></h2>
+  <p class="about">
+    SPORTZONE adalah website informasi olahraga
+    yang memberikan pengetahuan tentang berbagai
+    cabang olahraga. Website ini dibuat untuk
+    meningkatkan minat masyarakat terhadap gaya
+    hidup sehat dan aktivitas olahraga.
+  </p>
+</section>
+
+<section id="sports">
+  <h2 class="section-title">CABANG <span>OLAHRAGA</span></h2>
+
+  <div class="sports">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700">
+      <div class="card-content">
+        <h3>Sepak Bola</h3>
+        <p>
+          Olahraga beregu yang dimainkan oleh dua
+          tim dengan tujuan memasukkan bola ke gawang lawan.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=700">
+      <div class="card-content">
+        <h3>Badminton</h3>
+        <p>
+          Olahraga menggunakan raket dan shuttlecock
+          yang dimainkan secara tunggal maupun ganda.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700">
+      <div class="card-content">
+        <h3>Basket</h3>
+        <p>
+          Olahraga beregu yang bertujuan memasukkan
+          bola ke dalam ring lawan untuk mendapatkan poin.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">GALERI <span>OLAHRAGA</span></h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700">
+    <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=700">
+    <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?w=700">
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2 class="section-title">HUBUNGI <span>KAMI</span></h2>
+    <p>Website: SPORTZONE</p>
+    <p>Email: sportzone@gmail.com</p>
+    <p>Instagram: @sportzone.id</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 SPORTZONE. Website Tugas Akhir.</p>
+  <p>Dibuat dengan HTML, CSS dan JavaScript.</p>
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function() {
+    console.log('Menu dibuka:', this.textContent);
+  });
+});
+</script>
+
+</body>
+</html>
